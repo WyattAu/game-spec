@@ -9,6 +9,19 @@ ecosystems solved it or couldn't → implement in spec → adjust the proofs →
 Zero dependencies beyond Lean 4 core. Zero `sorry`s. CI fails on errors
 **and** on any `declaration uses sorry`.
 
+## Consuming
+
+Pin a tag, never a branch:
+
+```toml
+[[require]]
+name = "game-spec"
+git = "https://github.com/WyattAu/game-spec"
+rev = "v0.1.0"
+```
+
+Reservoir indexing is pending; the git pin works today.
+
 ## Scope
 
 | Game | Entry repo | Formal model | Key theorems |
